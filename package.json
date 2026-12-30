@@ -1,5 +1,5 @@
 {
-    "name": "@hamxyztmvn/baileys-pro",
+    "name": "@argabaikya-lang/baileys-pro",
     "version": "2.0.3",
     "description": "WhatsApp API Modification By hamxyz",
     "keywords": [
@@ -12,9 +12,9 @@
         "botwa",
         "stvnnvs"
     ],
-    "homepage": "https://github.com/hamxyztmvn/bails",
+    "homepage": "https://github.com/argabaikya-lang/bails",
     "repository": {
-        "url": "https://github.com/hamxyztmvn/bails"
+        "url": "https://github.com/argabaikya-lang/bails"
     },
     "license": "MIT",
     "author": "Adhiraj Singh",
